@@ -1,0 +1,616 @@
+Personalization Test — 2026-04-27 10:22
+Model: llama3.2:3b   Items in pool: 81
+
+======================================================================
+PERSONA: College Student Renter
+======================================================================
+
+  #1  [score 0.734 | relevance 0.62 | importance 8/10 | cat_match 1 | housing_development, city_spending]
+       Referral to Establish a Citywide Local Density Bonus Program  to Facilitate Lower-Cost Ownership Homes(Condominiums)(Reviewed by the Land Use, Housing & Economic Development Committee)  (2026-04-14)
+  Why: This agenda item is relevant to you because it specifically addresses the development of condominiums in Berkeley, which directly impacts housing affordability and ownership for renters like yourself in zip code 94720, aligning with your priorities on housing development and affordability.
+  Summary:
+  Here's a summary:  * The City Council is considering allowing
+  condominium developments in Berkeley to build more units without
+  having to create affordable housing units on-site. * People who
+  will be affected by this decision are:         + Homebuyers
+  (young families and aging residents) who want to buy condos at
+  lower prices         + Builders of condominiums who may find it
+  easier to develop and sell their projects * Money matters: the
+  City's Housing Trust Fund, which receives revenue from
+  affordable housing fees. * Dates matter: the proposal is being
+  reviewed in 2026, but a decision won't be made until April 14,
+  2026. * Time period matters: if the proposal passes, it could
+  start applying to new development projects sometime after
+  January 1, 2025 (but only for projects that already have
+  "vested" - i.e., been approved before that date). * This is a
+  proposal, and the City Council will vote on whether or not to
+  move forward with developing a citywide local density bonus
+  program.
+
+  #2  [score 0.73 | relevance 0.614 | importance 6/10 | cat_match 1 | housing_development, city_spending]
+       Amendments to BMC Title 23 (Zoning) to Update the Regulation of Nonconforming Lot Coverage, Floor Area Ratio and Density for Residential Uses in Selected Zoning Districts  (2026-03-24)
+  Why: This agenda item is relevant to you because it directly affects your neighborhood, with specific updates to zoning regulations that could impact property developers' use of space on lots in R-1, R-2, R-2A, and MU-R zones where you live, potentially influencing future housing development and affordability in the 94720 zip code.
+  Summary:
+  Here's what this means:  * The city is updating a rule about how
+  much property developers can use for buildings on a lot in
+  certain neighborhoods. These neighborhoods are R-1, R-2, R-2A,
+  and MU-R zones. * People living in these neighborhoods will be
+  affected if the new rules change how much space they can have
+  for buildings or how dense their neighborhood can be. * Money:
+  This decision doesn't directly mention a budget impact, but it
+  could affect future development plans and possibly require
+  adjustments to city staff's estimates. * Date: The decision will
+  take effect on 2026-03-24. * Address: This rule applies to
+  specific areas in Berkeley, including neighborhoods in R-1, R-2,
+  R-2A, and MU-R zones.  This is a proposal for changing the
+  existing rules.
+
+  #3  [score 0.726 | relevance 0.609 | importance 8/10 | cat_match 1 | public_safety, technology_privacy]
+       Public Safety Technology: Surveillance Technology Ordinance and Police Equipment Ordinance Approvals, Policy Updates, and Contract Authority  (2026-03-24)
+  Why: This agenda item is relevant to you because it deals with public safety technology, specifically surveillance technology, which aligns with your concerns about data privacy and immigration-related local policies, as well as your willingness to welcome significant change in your neighborhood.
+  Summary:
+  Here's what the city is deciding or considering:  * The City
+  Council wants to update how they use surveillance technology and
+  equipment in public spaces. Specifically, they want to:
+  + Use drones (UAS) for police work and make rules about when
+  they can be used.         + Install cameras that can see a wide
+  area (PTZ fixed surveillance cameras) and use software to
+  investigate crimes. * The City Council wants to spend money on
+  these new technologies and make changes to their contracts with
+  Flock Safety, a company that provides these services.  Who is
+  affected:  * Police officers who will be using the new equipment
+  * Residents who live in areas where the new technology may be
+  installed  What matters:  * Dates: The city council meeting is
+  scheduled for March 24, 2026. * Addresses: There are no specific
+  addresses mentioned, but cameras and surveillance systems may be
+  installed at various locations throughout the city.  This is a
+  proposal to adopt new policies and contracts.
+
+======================================================================
+PERSONA: Working Parent, Low Income
+======================================================================
+
+  #1  [score 0.736 | relevance 0.622 | importance 8/10 | cat_match 1 | housing_development, city_spending]
+       Referral to Establish a Citywide Local Density Bonus Program  to Facilitate Lower-Cost Ownership Homes(Condominiums)(Reviewed by the Land Use, Housing & Economic Development Committee)  (2026-04-14)
+  Why: This agenda item is relevant to this user because it directly addresses their priorities of housing development and affordability, as well as their concerns about public health (as affordable homes can improve community stability) and social services (as stable housing can support vulnerable populations), particularly in the context of local ownership homes and potential impact on young families with children in local public schools.
+  Summary:
+  Here's a summary:  * The City Council is considering allowing
+  condominium developments in Berkeley to build more units without
+  having to create affordable housing units on-site. * People who
+  will be affected by this decision are:         + Homebuyers
+  (young families and aging residents) who want to buy condos at
+  lower prices         + Builders of condominiums who may find it
+  easier to develop and sell their projects * Money matters: the
+  City's Housing Trust Fund, which receives revenue from
+  affordable housing fees. * Dates matter: the proposal is being
+  reviewed in 2026, but a decision won't be made until April 14,
+  2026. * Time period matters: if the proposal passes, it could
+  start applying to new development projects sometime after
+  January 1, 2025 (but only for projects that already have
+  "vested" - i.e., been approved before that date). * This is a
+  proposal, and the City Council will vote on whether or not to
+  move forward with developing a citywide local density bonus
+  program.
+
+  #2  [score 0.719 | relevance 0.599 | importance 6/10 | cat_match 1 | housing_development, city_spending]
+       Amendments to BMC Title 23 (Zoning) to Update the Regulation of Nonconforming Lot Coverage, Floor Area Ratio and Density for Residential Uses in Selected Zoning Districts  (2026-03-24)
+  Why: This agenda item is relevant to you because it directly affects your neighborhood's zoning regulations, which will impact the density and development of the area where you live with your children in local public schools, aligning with your priorities on housing development and affordability.
+  Summary:
+  Here's what this means:  * The city is updating a rule about how
+  much property developers can use for buildings on a lot in
+  certain neighborhoods. These neighborhoods are R-1, R-2, R-2A,
+  and MU-R zones. * People living in these neighborhoods will be
+  affected if the new rules change how much space they can have
+  for buildings or how dense their neighborhood can be. * Money:
+  This decision doesn't directly mention a budget impact, but it
+  could affect future development plans and possibly require
+  adjustments to city staff's estimates. * Date: The decision will
+  take effect on 2026-03-24. * Address: This rule applies to
+  specific areas in Berkeley, including neighborhoods in R-1, R-2,
+  R-2A, and MU-R zones.  This is a proposal for changing the
+  existing rules.
+
+  #3  [score 0.71 | relevance 0.586 | importance 8/10 | cat_match 1 | housing_development, administrative]
+       Project to Increase Telegraph and Claremont Housing (PITCH) Rezoning(Reviewed by the Land Use, Housing & Economic Development Committee)  (2026-03-10)
+  Why: This agenda item is relevant to this user because it directly impacts the housing development and affordability in their neighborhood, specifically in the area they live and work, as the rezoning would lead to increased construction of taller buildings with more affordable housing options.
+  Summary:
+  Here's what matters:  * The city is considering changing some
+  land-use rules in the Telegraph and Claremont areas of Berkeley.
+  This means that if you live, work, or own property in these
+  areas, you'll be affected by these changes. * The goal is to
+  increase housing development with taller buildings, so more
+  people can afford to live in these areas. * Money: There's no
+  specific budget mentioned for this project. * Dates: A public
+  hearing and vote on the project are scheduled for March 10,
+  2026. * Addresses/Time Periods: The changes will apply along
+  Telegraph Avenue from Parker Street south of the Oakland border
+  at Woolsey Street.
+
+======================================================================
+PERSONA: Longtime Homeowner, Retired
+======================================================================
+
+  #1  [score 0.74 | relevance 0.629 | importance 8/10 | cat_match 1 | housing_development, city_spending]
+       Referral to Establish a Citywide Local Density Bonus Program  to Facilitate Lower-Cost Ownership Homes(Condominiums)(Reviewed by the Land Use, Housing & Economic Development Committee)  (2026-04-14)
+  Why: This agenda item is relevant to you because it addresses the affordability of housing in Berkeley, particularly condominiums, which aligns with your priority of affordable transportation and infrastructure options for homeowners like yourself. The potential changes to the development process could impact the cost of buying or owning a condo in your neighborhood, which is essential to maintaining the local character you value.
+  Summary:
+  Here's a summary:  * The City Council is considering allowing
+  condominium developments in Berkeley to build more units without
+  having to create affordable housing units on-site. * People who
+  will be affected by this decision are:         + Homebuyers
+  (young families and aging residents) who want to buy condos at
+  lower prices         + Builders of condominiums who may find it
+  easier to develop and sell their projects * Money matters: the
+  City's Housing Trust Fund, which receives revenue from
+  affordable housing fees. * Dates matter: the proposal is being
+  reviewed in 2026, but a decision won't be made until April 14,
+  2026. * Time period matters: if the proposal passes, it could
+  start applying to new development projects sometime after
+  January 1, 2025 (but only for projects that already have
+  "vested" - i.e., been approved before that date). * This is a
+  proposal, and the City Council will vote on whether or not to
+  move forward with developing a citywide local density bonus
+  program.
+
+  #2  [score 0.726 | relevance 0.609 | importance 6/10 | cat_match 1 | housing_development, city_spending]
+       Amendments to BMC Title 23 (Zoning) to Update the Regulation of Nonconforming Lot Coverage, Floor Area Ratio and Density for Residential Uses in Selected Zoning Districts  (2026-03-24)
+  Why: This agenda item is relevant to this user because it proposes changes to zoning regulations that could impact property values, aesthetics, and overall character of their neighborhood in zip code 94705, specifically R-1, R-2, R-2A, and MU-R zones, which they prefer to maintain as is.
+  Summary:
+  Here's what this means:  * The city is updating a rule about how
+  much property developers can use for buildings on a lot in
+  certain neighborhoods. These neighborhoods are R-1, R-2, R-2A,
+  and MU-R zones. * People living in these neighborhoods will be
+  affected if the new rules change how much space they can have
+  for buildings or how dense their neighborhood can be. * Money:
+  This decision doesn't directly mention a budget impact, but it
+  could affect future development plans and possibly require
+  adjustments to city staff's estimates. * Date: The decision will
+  take effect on 2026-03-24. * Address: This rule applies to
+  specific areas in Berkeley, including neighborhoods in R-1, R-2,
+  R-2A, and MU-R zones.  This is a proposal for changing the
+  existing rules.
+
+  #3  [score 0.695 | relevance 0.564 | importance 4/10 | cat_match 1 | housing_development, city_spending]
+       California Affordable Housing and Sustainable Communities Grant Application and Agreement with East Bay Asian Local Development Corporation for the Proposed Affordable Housing Project at North Berkeley BART  (2026-04-21)
+  Why: This agenda item is relevant to you as the homeowner in zip code 94705 because it involves the city's allocation of $9 million, which may impact the future development and affordability of housing projects in your neighborhood, aligning with one of your priorities: transportation and infrastructure.
+  Summary:
+  Here's a summary:  The city is deciding: - Whether to enter into
+  an agreement with East Bay Asian Local Development Corporation
+  for funding from California's Affordable Housing and Sustainable
+  Communities program.  Who is affected: - The city, the East Bay
+  Asian Local Development Corporation, and residents of North
+  Berkeley who will benefit from this affordable housing project
+  near the BART station.  What matters: - $9 million (amount of
+  state funding that could be accepted) - 2026-04-21 (meeting date
+  when a decision is expected)  This is a proposal for an
+  agreement.
+
+======================================================================
+PERSONA: Young Tech Worker, New to Berkeley
+======================================================================
+
+  #1  [score 0.734 | relevance 0.62 | importance 6/10 | cat_match 1 | housing_development, city_spending]
+       Amendments to BMC Title 23 (Zoning) to Update the Regulation of Nonconforming Lot Coverage, Floor Area Ratio and Density for Residential Uses in Selected Zoning Districts  (2026-03-24)
+  Why: This agenda item is relevant to you because it directly addresses concerns about housing development and affordability in your neighborhood, as the proposed changes to the zoning regulations in R-1, R-2, R-2A, and MU-R zones could impact the amount of space available for building in certain areas, potentially affecting the density and overall character of your community.
+  Summary:
+  Here's what this means:  * The city is updating a rule about how
+  much property developers can use for buildings on a lot in
+  certain neighborhoods. These neighborhoods are R-1, R-2, R-2A,
+  and MU-R zones. * People living in these neighborhoods will be
+  affected if the new rules change how much space they can have
+  for buildings or how dense their neighborhood can be. * Money:
+  This decision doesn't directly mention a budget impact, but it
+  could affect future development plans and possibly require
+  adjustments to city staff's estimates. * Date: The decision will
+  take effect on 2026-03-24. * Address: This rule applies to
+  specific areas in Berkeley, including neighborhoods in R-1, R-2,
+  R-2A, and MU-R zones.  This is a proposal for changing the
+  existing rules.
+
+  #2  [score 0.73 | relevance 0.614 | importance 8/10 | cat_match 1 | public_safety, technology_privacy]
+       Public Safety Technology: Surveillance Technology Ordinance and Police Equipment Ordinance Approvals, Policy Updates, and Contract Authority  (2026-03-24)
+  Why: This agenda item is relevant to you because it directly affects your data privacy and technology priorities as a renter in zip code 94710, specifically through the potential use of surveillance technologies such as drones and PTZ cameras with software for investigating crimes, which could impact your personal safety and autonomy.
+  Summary:
+  Here's what the city is deciding or considering:  * The City
+  Council wants to update how they use surveillance technology and
+  equipment in public spaces. Specifically, they want to:
+  + Use drones (UAS) for police work and make rules about when
+  they can be used.         + Install cameras that can see a wide
+  area (PTZ fixed surveillance cameras) and use software to
+  investigate crimes. * The City Council wants to spend money on
+  these new technologies and make changes to their contracts with
+  Flock Safety, a company that provides these services.  Who is
+  affected:  * Police officers who will be using the new equipment
+  * Residents who live in areas where the new technology may be
+  installed  What matters:  * Dates: The city council meeting is
+  scheduled for March 24, 2026. * Addresses: There are no specific
+  addresses mentioned, but cameras and surveillance systems may be
+  installed at various locations throughout the city.  This is a
+  proposal to adopt new policies and contracts.
+
+  #3  [score 0.728 | relevance 0.612 | importance 8/10 | cat_match 1 | housing_development, city_spending]
+       Referral to Establish a Citywide Local Density Bonus Program  to Facilitate Lower-Cost Ownership Homes(Condominiums)(Reviewed by the Land Use, Housing & Economic Development Committee)  (2026-04-14)
+  Why: This agenda item is relevant to you because it addresses your top priority of housing development and affordability by potentially making it easier for developers to build more affordable condominium units, which could lead to lower-cost homeownership options in the 94710 zip code where you live.
+  Summary:
+  Here's a summary:  * The City Council is considering allowing
+  condominium developments in Berkeley to build more units without
+  having to create affordable housing units on-site. * People who
+  will be affected by this decision are:         + Homebuyers
+  (young families and aging residents) who want to buy condos at
+  lower prices         + Builders of condominiums who may find it
+  easier to develop and sell their projects * Money matters: the
+  City's Housing Trust Fund, which receives revenue from
+  affordable housing fees. * Dates matter: the proposal is being
+  reviewed in 2026, but a decision won't be made until April 14,
+  2026. * Time period matters: if the proposal passes, it could
+  start applying to new development projects sometime after
+  January 1, 2025 (but only for projects that already have
+  "vested" - i.e., been approved before that date). * This is a
+  proposal, and the City Council will vote on whether or not to
+  move forward with developing a citywide local density bonus
+  program.
+
+======================================================================
+PERSONA: Small Business Owner, Downtown
+======================================================================
+
+  #1  [score 0.743 | relevance 0.633 | importance 8/10 | cat_match 1 | housing_development, city_spending]
+       Referral to Establish a Citywide Local Density Bonus Program  to Facilitate Lower-Cost Ownership Homes(Condominiums)(Reviewed by the Land Use, Housing & Economic Development Committee)  (2026-04-14)
+  Why: This agenda item is relevant to you because it deals with affordable housing options in Berkeley, which aligns with your top priority of transportation and infrastructure, as well as your concern for public safety and policing, specifically the impact on families with children in local schools who may benefit from lower-cost homeownership.
+  Summary:
+  Here's a summary:  * The City Council is considering allowing
+  condominium developments in Berkeley to build more units without
+  having to create affordable housing units on-site. * People who
+  will be affected by this decision are:         + Homebuyers
+  (young families and aging residents) who want to buy condos at
+  lower prices         + Builders of condominiums who may find it
+  easier to develop and sell their projects * Money matters: the
+  City's Housing Trust Fund, which receives revenue from
+  affordable housing fees. * Dates matter: the proposal is being
+  reviewed in 2026, but a decision won't be made until April 14,
+  2026. * Time period matters: if the proposal passes, it could
+  start applying to new development projects sometime after
+  January 1, 2025 (but only for projects that already have
+  "vested" - i.e., been approved before that date). * This is a
+  proposal, and the City Council will vote on whether or not to
+  move forward with developing a citywide local density bonus
+  program.
+
+  #2  [score 0.729 | relevance 0.613 | importance 6/10 | cat_match 1 | housing_development, city_spending]
+       Amendments to BMC Title 23 (Zoning) to Update the Regulation of Nonconforming Lot Coverage, Floor Area Ratio and Density for Residential Uses in Selected Zoning Districts  (2026-03-24)
+  Why: This agenda item is relevant to you because it directly impacts your neighborhood's character and potential future development, as changes to zoning regulations could affect how much space homeowners can use on their properties in R-1, R-2, R-2A, and MU-R zones, where you live.
+  Summary:
+  Here's what this means:  * The city is updating a rule about how
+  much property developers can use for buildings on a lot in
+  certain neighborhoods. These neighborhoods are R-1, R-2, R-2A,
+  and MU-R zones. * People living in these neighborhoods will be
+  affected if the new rules change how much space they can have
+  for buildings or how dense their neighborhood can be. * Money:
+  This decision doesn't directly mention a budget impact, but it
+  could affect future development plans and possibly require
+  adjustments to city staff's estimates. * Date: The decision will
+  take effect on 2026-03-24. * Address: This rule applies to
+  specific areas in Berkeley, including neighborhoods in R-1, R-2,
+  R-2A, and MU-R zones.  This is a proposal for changing the
+  existing rules.
+
+  #3  [score 0.715 | relevance 0.592 | importance 4/10 | cat_match 1 | housing_development, city_spending]
+       California Affordable Housing and Sustainable Communities Grant Application and Agreement with East Bay Asian Local Development Corporation for the Proposed Affordable Housing Project at North Berkeley BART  (2026-04-21)
+  Why: This agenda item is relevant to you because it involves the use of $9 million in state funding, which will benefit your local community and impact the development and affordability of housing in North Berkeley, particularly considering your interests in government spending and public safety.
+  Summary:
+  Here's a summary:  The city is deciding: - Whether to enter into
+  an agreement with East Bay Asian Local Development Corporation
+  for funding from California's Affordable Housing and Sustainable
+  Communities program.  Who is affected: - The city, the East Bay
+  Asian Local Development Corporation, and residents of North
+  Berkeley who will benefit from this affordable housing project
+  near the BART station.  What matters: - $9 million (amount of
+  state funding that could be accepted) - 2026-04-21 (meeting date
+  when a decision is expected)  This is a proposal for an
+  agreement.
+
+======================================================================
+PERSONA: Unhoused or Housing-Unstable
+======================================================================
+
+  #1  [score 0.746 | relevance 0.637 | importance 8/10 | cat_match 1 | housing_development, city_spending]
+       Referral to Establish a Citywide Local Density Bonus Program  to Facilitate Lower-Cost Ownership Homes(Condominiums)(Reviewed by the Land Use, Housing & Economic Development Committee)  (2026-04-14)
+  Why: This agenda item is relevant to you because it addresses public health (affordable housing), social services (housing development and affordability), and civil rights and immigration (as it involves consideration of low-income homebuyers and potential impact on the community, which can be related to immigration status) through a proposed policy that aims to facilitate lower-cost ownership homes, specifically condominiums.
+  Summary:
+  Here's a summary:  * The City Council is considering allowing
+  condominium developments in Berkeley to build more units without
+  having to create affordable housing units on-site. * People who
+  will be affected by this decision are:         + Homebuyers
+  (young families and aging residents) who want to buy condos at
+  lower prices         + Builders of condominiums who may find it
+  easier to develop and sell their projects * Money matters: the
+  City's Housing Trust Fund, which receives revenue from
+  affordable housing fees. * Dates matter: the proposal is being
+  reviewed in 2026, but a decision won't be made until April 14,
+  2026. * Time period matters: if the proposal passes, it could
+  start applying to new development projects sometime after
+  January 1, 2025 (but only for projects that already have
+  "vested" - i.e., been approved before that date). * This is a
+  proposal, and the City Council will vote on whether or not to
+  move forward with developing a citywide local density bonus
+  program.
+
+  #2  [score 0.743 | relevance 0.633 | importance 6/10 | cat_match 1 | housing_development, city_spending]
+       Amendments to BMC Title 23 (Zoning) to Update the Regulation of Nonconforming Lot Coverage, Floor Area Ratio and Density for Residential Uses in Selected Zoning Districts  (2026-03-24)
+  Why: This agenda item is relevant to this user because the proposed changes to BMC Title 23 (Zoning) regulation could impact the density of their neighborhood, particularly if it leads to increased development and gentrification, which may affect housing affordability and availability in the area where they live without stable housing.
+  Summary:
+  Here's what this means:  * The city is updating a rule about how
+  much property developers can use for buildings on a lot in
+  certain neighborhoods. These neighborhoods are R-1, R-2, R-2A,
+  and MU-R zones. * People living in these neighborhoods will be
+  affected if the new rules change how much space they can have
+  for buildings or how dense their neighborhood can be. * Money:
+  This decision doesn't directly mention a budget impact, but it
+  could affect future development plans and possibly require
+  adjustments to city staff's estimates. * Date: The decision will
+  take effect on 2026-03-24. * Address: This rule applies to
+  specific areas in Berkeley, including neighborhoods in R-1, R-2,
+  R-2A, and MU-R zones.  This is a proposal for changing the
+  existing rules.
+
+  #3  [score 0.731 | relevance 0.616 | importance 8/10 | cat_match 1 | housing_development, administrative]
+       Project to Increase Telegraph and Claremont Housing (PITCH) Rezoning(Reviewed by the Land Use, Housing & Economic Development Committee)  (2026-03-10)
+  Why: This agenda item is relevant to you because it directly addresses the issue of housing affordability and development in your neighborhood, specifically in the Telegraph and Claremont areas where you do not have stable housing, which aligns with your top priorities of public health, social services, housing development and affordability, and civil rights.
+  Summary:
+  Here's what matters:  * The city is considering changing some
+  land-use rules in the Telegraph and Claremont areas of Berkeley.
+  This means that if you live, work, or own property in these
+  areas, you'll be affected by these changes. * The goal is to
+  increase housing development with taller buildings, so more
+  people can afford to live in these areas. * Money: There's no
+  specific budget mentioned for this project. * Dates: A public
+  hearing and vote on the project are scheduled for March 10,
+  2026. * Addresses/Time Periods: The changes will apply along
+  Telegraph Avenue from Parker Street south of the Oakland border
+  at Woolsey Street.
+
+======================================================================
+PERSONA: Environmentally-Focused Professional
+======================================================================
+
+  #1  [score 0.71 | relevance 0.586 | importance 8/10 | cat_match 1 | public_safety, technology_privacy]
+       Public Safety Technology: Surveillance Technology Ordinance and Police Equipment Ordinance Approvals, Policy Updates, and Contract Authority  (2026-03-24)
+  Why: This agenda item is relevant to you because it specifically addresses surveillance technology, which is one of your top priorities, as well as police equipment, which may impact public safety in your neighborhood, making it an important topic for a renter like yourself who values government transparency and accountability.
+  Summary:
+  Here's what the city is deciding or considering:  * The City
+  Council wants to update how they use surveillance technology and
+  equipment in public spaces. Specifically, they want to:
+  + Use drones (UAS) for police work and make rules about when
+  they can be used.         + Install cameras that can see a wide
+  area (PTZ fixed surveillance cameras) and use software to
+  investigate crimes. * The City Council wants to spend money on
+  these new technologies and make changes to their contracts with
+  Flock Safety, a company that provides these services.  Who is
+  affected:  * Police officers who will be using the new equipment
+  * Residents who live in areas where the new technology may be
+  installed  What matters:  * Dates: The city council meeting is
+  scheduled for March 24, 2026. * Addresses: There are no specific
+  addresses mentioned, but cameras and surveillance systems may be
+  installed at various locations throughout the city.  This is a
+  proposal to adopt new policies and contracts.
+
+  #2  [score 0.676 | relevance 0.537 | importance 6/10 | cat_match 1 | civil_rights, technology_privacy]
+       Social Justice Implications of contracts with the Immigration Data Broker, Flock Safety  (2026-04-21)
+  Why: This agenda item is relevant to this user because it addresses their concern about surveillance technology and data privacy, as the proposed action would prevent Berkeley from sharing its citizens' public space images with immigration authorities.
+  Summary:
+  Here's a summary:  The city council is deciding not to renew a
+  contract with Flock Safety, a company that helps cities collect
+  surveillance images and footage from cameras. This means
+  Berkeley will stop sharing its surveillance data with
+  immigration authorities.  Berkeley residents who use the city's
+  public spaces (like parks or streets) are affected because their
+  images might be shared with immigration authorities if the
+  contract isn't canceled.  The money involved is not explicitly
+  stated, but it likely refers to an annual payment for the
+  service.   This action is a proposal (suggesting cancellation of
+  the contract).
+
+  #3  [score 0.671 | relevance 0.529 | importance 4/10 | cat_match 1 | environment, public_safety]
+       Resolution Opposing Bureau of Land Management Oil and Gas Leasing and Drilling on California Public Lands and Parks  (2026-03-10)
+  Why: This agenda item is relevant to you, as it directly relates to environmental sustainability concerns, specifically regarding the potential drilling of oil and gas on California public lands near Mount Diablo State Park, which falls within your zip code (94702).
+  Summary:
+  Here's what's happening:  * The city is considering a resolution
+  opposing the Bureau of Land Management (BLM) from leasing and
+  drilling for oil and gas on approximately 1.6 million acres of
+  California public lands, including nearby parks like Mount
+  Diablo State Park. * People who care about these parks and
+  California's natural environment might be affected by this
+  decision. * The issue matters because it involves the potential
+  drilling of oil and gas on public lands that are close to
+  several parks. * This is a proposal for the city council to
+  consider adopting a resolution.
+
+======================================================================
+PERSONA: Recent Immigrant, Service Worker
+======================================================================
+
+  #1  [score 0.735 | relevance 0.621 | importance 8/10 | cat_match 1 | housing_development, city_spending]
+       Referral to Establish a Citywide Local Density Bonus Program  to Facilitate Lower-Cost Ownership Homes(Condominiums)(Reviewed by the Land Use, Housing & Economic Development Committee)  (2026-04-14)
+  Why: This agenda item is relevant to you because it addresses housing development and affordability in your neighborhood, specifically allowing for more units of condominiums to be built without requiring affordable housing units on-site, which could lead to lower-cost ownership homes that may benefit young families like yours who are looking to buy or rent homes at lower prices.
+  Summary:
+  Here's a summary:  * The City Council is considering allowing
+  condominium developments in Berkeley to build more units without
+  having to create affordable housing units on-site. * People who
+  will be affected by this decision are:         + Homebuyers
+  (young families and aging residents) who want to buy condos at
+  lower prices         + Builders of condominiums who may find it
+  easier to develop and sell their projects * Money matters: the
+  City's Housing Trust Fund, which receives revenue from
+  affordable housing fees. * Dates matter: the proposal is being
+  reviewed in 2026, but a decision won't be made until April 14,
+  2026. * Time period matters: if the proposal passes, it could
+  start applying to new development projects sometime after
+  January 1, 2025 (but only for projects that already have
+  "vested" - i.e., been approved before that date). * This is a
+  proposal, and the City Council will vote on whether or not to
+  move forward with developing a citywide local density bonus
+  program.
+
+  #2  [score 0.718 | relevance 0.597 | importance 6/10 | cat_match 1 | housing_development, city_spending]
+       Amendments to BMC Title 23 (Zoning) to Update the Regulation of Nonconforming Lot Coverage, Floor Area Ratio and Density for Residential Uses in Selected Zoning Districts  (2026-03-24)
+  Why: This agenda item is relevant to you because it affects your neighborhood's zoning regulations, which could impact the density of homes in R-1, R-2, R-2A, and MU-R zones where you live, potentially changing the layout and affordability of your community.
+  Summary:
+  Here's what this means:  * The city is updating a rule about how
+  much property developers can use for buildings on a lot in
+  certain neighborhoods. These neighborhoods are R-1, R-2, R-2A,
+  and MU-R zones. * People living in these neighborhoods will be
+  affected if the new rules change how much space they can have
+  for buildings or how dense their neighborhood can be. * Money:
+  This decision doesn't directly mention a budget impact, but it
+  could affect future development plans and possibly require
+  adjustments to city staff's estimates. * Date: The decision will
+  take effect on 2026-03-24. * Address: This rule applies to
+  specific areas in Berkeley, including neighborhoods in R-1, R-2,
+  R-2A, and MU-R zones.  This is a proposal for changing the
+  existing rules.
+
+  #3  [score 0.717 | relevance 0.595 | importance 8/10 | cat_match 1 | housing_development, administrative]
+       Project to Increase Telegraph and Claremont Housing (PITCH) Rezoning(Reviewed by the Land Use, Housing & Economic Development Committee)  (2026-03-10)
+  Why: This agenda item is relevant because it directly impacts the housing development and affordability in your neighborhood, specifically along Telegraph Avenue, which could affect you as a renter with children in local public schools.
+  Summary:
+  Here's what matters:  * The city is considering changing some
+  land-use rules in the Telegraph and Claremont areas of Berkeley.
+  This means that if you live, work, or own property in these
+  areas, you'll be affected by these changes. * The goal is to
+  increase housing development with taller buildings, so more
+  people can afford to live in these areas. * Money: There's no
+  specific budget mentioned for this project. * Dates: A public
+  hearing and vote on the project are scheduled for March 10,
+  2026. * Addresses/Time Periods: The changes will apply along
+  Telegraph Avenue from Parker Street south of the Oakland border
+  at Woolsey Street.
+
+======================================================================
+PERSONA: Engaged Civic Activist, Middle-Aged
+======================================================================
+
+  #1  [score 0.742 | relevance 0.632 | importance 8/10 | cat_match 1 | housing_development, city_spending]
+       Referral to Establish a Citywide Local Density Bonus Program  to Facilitate Lower-Cost Ownership Homes(Condominiums)(Reviewed by the Land Use, Housing & Economic Development Committee)  (2026-04-14)
+  Why: This agenda item is relevant to you because it directly addresses your concern about public safety and policing, as well as your priorities on affordable housing and immigration-related policies, specifically in the context of condominium developments and their impact on local families, including those with children attending local public schools.
+  Summary:
+  Here's a summary:  * The City Council is considering allowing
+  condominium developments in Berkeley to build more units without
+  having to create affordable housing units on-site. * People who
+  will be affected by this decision are:         + Homebuyers
+  (young families and aging residents) who want to buy condos at
+  lower prices         + Builders of condominiums who may find it
+  easier to develop and sell their projects * Money matters: the
+  City's Housing Trust Fund, which receives revenue from
+  affordable housing fees. * Dates matter: the proposal is being
+  reviewed in 2026, but a decision won't be made until April 14,
+  2026. * Time period matters: if the proposal passes, it could
+  start applying to new development projects sometime after
+  January 1, 2025 (but only for projects that already have
+  "vested" - i.e., been approved before that date). * This is a
+  proposal, and the City Council will vote on whether or not to
+  move forward with developing a citywide local density bonus
+  program.
+
+  #2  [score 0.727 | relevance 0.61 | importance 6/10 | cat_match 1 | housing_development, city_spending]
+       Amendments to BMC Title 23 (Zoning) to Update the Regulation of Nonconforming Lot Coverage, Floor Area Ratio and Density for Residential Uses in Selected Zoning Districts  (2026-03-24)
+  Why: This agenda item is relevant to you because it affects zoning regulations in your neighborhood (R-1, R-2, R-2A, and MU-R zones) that could impact property developers' construction plans, potentially altering the density and character of your community, which is a concern for you as a homeowner with children in local public schools.
+  Summary:
+  Here's what this means:  * The city is updating a rule about how
+  much property developers can use for buildings on a lot in
+  certain neighborhoods. These neighborhoods are R-1, R-2, R-2A,
+  and MU-R zones. * People living in these neighborhoods will be
+  affected if the new rules change how much space they can have
+  for buildings or how dense their neighborhood can be. * Money:
+  This decision doesn't directly mention a budget impact, but it
+  could affect future development plans and possibly require
+  adjustments to city staff's estimates. * Date: The decision will
+  take effect on 2026-03-24. * Address: This rule applies to
+  specific areas in Berkeley, including neighborhoods in R-1, R-2,
+  R-2A, and MU-R zones.  This is a proposal for changing the
+  existing rules.
+
+  #3  [score 0.719 | relevance 0.598 | importance 8/10 | cat_match 1 | public_safety, technology_privacy]
+       Public Safety Technology: Surveillance Technology Ordinance and Police Equipment Ordinance Approvals, Policy Updates, and Contract Authority  (2026-03-24)
+  Why: This agenda item is relevant to you because it involves the use of surveillance technology by the police department in public spaces, specifically in your neighborhood where there are schools and potentially residential areas with cameras that could be installed, aligning with your concerns about public safety, data privacy, and government accountability.
+  Summary:
+  Here's what the city is deciding or considering:  * The City
+  Council wants to update how they use surveillance technology and
+  equipment in public spaces. Specifically, they want to:
+  + Use drones (UAS) for police work and make rules about when
+  they can be used.         + Install cameras that can see a wide
+  area (PTZ fixed surveillance cameras) and use software to
+  investigate crimes. * The City Council wants to spend money on
+  these new technologies and make changes to their contracts with
+  Flock Safety, a company that provides these services.  Who is
+  affected:  * Police officers who will be using the new equipment
+  * Residents who live in areas where the new technology may be
+  installed  What matters:  * Dates: The city council meeting is
+  scheduled for March 24, 2026. * Addresses: There are no specific
+  addresses mentioned, but cameras and surveillance systems may be
+  installed at various locations throughout the city.  This is a
+  proposal to adopt new policies and contracts.
+
+======================================================================
+PERSONA: Wealthy Homeowner, Conservative-Leaning
+======================================================================
+
+  #1  [score 0.736 | relevance 0.622 | importance 8/10 | cat_match 1 | housing_development, city_spending]
+       Referral to Establish a Citywide Local Density Bonus Program  to Facilitate Lower-Cost Ownership Homes(Condominiums)(Reviewed by the Land Use, Housing & Economic Development Committee)  (2026-04-14)
+  Why: This agenda item is relevant to you because it deals with issues of public safety (as condominium developments can impact neighborhood character), government contracts and spending (as the decision affects the use of city funds for affordable housing), and transportation and infrastructure, as new development projects may alter traffic patterns and urban planning in your neighborhood.
+  Summary:
+  Here's a summary:  * The City Council is considering allowing
+  condominium developments in Berkeley to build more units without
+  having to create affordable housing units on-site. * People who
+  will be affected by this decision are:         + Homebuyers
+  (young families and aging residents) who want to buy condos at
+  lower prices         + Builders of condominiums who may find it
+  easier to develop and sell their projects * Money matters: the
+  City's Housing Trust Fund, which receives revenue from
+  affordable housing fees. * Dates matter: the proposal is being
+  reviewed in 2026, but a decision won't be made until April 14,
+  2026. * Time period matters: if the proposal passes, it could
+  start applying to new development projects sometime after
+  January 1, 2025 (but only for projects that already have
+  "vested" - i.e., been approved before that date). * This is a
+  proposal, and the City Council will vote on whether or not to
+  move forward with developing a citywide local density bonus
+  program.
+
+  #2  [score 0.727 | relevance 0.61 | importance 6/10 | cat_match 1 | housing_development, city_spending]
+       Amendments to BMC Title 23 (Zoning) to Update the Regulation of Nonconforming Lot Coverage, Floor Area Ratio and Density for Residential Uses in Selected Zoning Districts  (2026-03-24)
+  Why: This agenda item is relevant to you because it affects your neighborhood, specifically the zoning regulations that govern property development and density in R-1, R-2, R-2A, and MU-R zones where you live, which could potentially change how much space you have for buildings or how dense your neighborhood can be.
+  Summary:
+  Here's what this means:  * The city is updating a rule about how
+  much property developers can use for buildings on a lot in
+  certain neighborhoods. These neighborhoods are R-1, R-2, R-2A,
+  and MU-R zones. * People living in these neighborhoods will be
+  affected if the new rules change how much space they can have
+  for buildings or how dense their neighborhood can be. * Money:
+  This decision doesn't directly mention a budget impact, but it
+  could affect future development plans and possibly require
+  adjustments to city staff's estimates. * Date: The decision will
+  take effect on 2026-03-24. * Address: This rule applies to
+  specific areas in Berkeley, including neighborhoods in R-1, R-2,
+  R-2A, and MU-R zones.  This is a proposal for changing the
+  existing rules.
+
+  #3  [score 0.7 | relevance 0.571 | importance 8/10 | cat_match 1 | public_safety, technology_privacy]
+       Public Safety Technology: Surveillance Technology Ordinance and Police Equipment Ordinance Approvals, Policy Updates, and Contract Authority  (2026-03-24)
+  Why: This agenda item is relevant to you because it involves public safety technology and equipment that will affect your neighborhood's quality of life, specifically with regards to surveillance cameras and drones being used in public spaces, which may impact the safety and security measures in place for your community.
+  Summary:
+  Here's what the city is deciding or considering:  * The City
+  Council wants to update how they use surveillance technology and
+  equipment in public spaces. Specifically, they want to:
+  + Use drones (UAS) for police work and make rules about when
+  they can be used.         + Install cameras that can see a wide
+  area (PTZ fixed surveillance cameras) and use software to
+  investigate crimes. * The City Council wants to spend money on
+  these new technologies and make changes to their contracts with
+  Flock Safety, a company that provides these services.  Who is
+  affected:  * Police officers who will be using the new equipment
+  * Residents who live in areas where the new technology may be
+  installed  What matters:  * Dates: The city council meeting is
+  scheduled for March 24, 2026. * Addresses: There are no specific
+  addresses mentioned, but cameras and surveillance systems may be
+  installed at various locations throughout the city.  This is a
+  proposal to adopt new policies and contracts.

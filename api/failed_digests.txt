@@ -1,0 +1,354 @@
+=== FAILED: 2026-04-21 item 16 ===
+Title: Support SB 222 (Wiener), the Heat Pump Access Act; SB 868 (Wiener), the Plug and Play Solar Act; and AB 2389 (Irwin), the Keeping Solar Affordable Act
+Raw response:
+{
+  "title": "Support Key Energy Bills",
+  "bullets": [
+    - "SB 222 (Wiener): Heat Pump Access Act — Support"
+    - "SB 868 (Wiener): Plug and Play Solar Act — Support"
+    - "AB 2389 (Irwin): Keeping Solar Affordable Act — Support"
+    - "Staff time allocation: $X,XXXX for bill support"
+    - "Letters of support to submit to Governor Newsom, Senator Arreguin, Assemblymember Wicks"
+  ]
+}
+
+=== FAILED: 2026-04-21 item 17 ===
+Title: Setting Measurable Goals and Metrics for Key City Priorities(Reviewed by the Health, Life, Enrichment, Equity & Community Committee)
+Raw response:
+{
+  "title": "Setting Measurable Goals for Key City Priorities",
+  "bullets": [
+    "Refer to City Manager to develop 10-20 measurable goals and metrics reflecting key priorities",
+    "Goals should focus on outcomes mattering most to residents, demonstrating impact of City government and quality of life",
+    "Provide quarterly updates with progress towards goals via accessible dashboard on city website or mechanism"
+  ]
+
+=== FAILED: 2026-04-14 item 1 ===
+Title: Contract No. 32400067 Amendment: Westcoast Online Information Systems, Inc. DBA NetFile for Online Campaign Reporting, Public Financing Administration, Form 700 Filing and Tracking, State Law SB 827 Fiscal & Financial Training and Tracking, and State Law AB 1234 Ethics Training and Tracking
+Raw response:
+{
+  "title": "Amends Contract with Westcoast Online Information Systems",
+  "bullets": [
+    - Increases contract amount by $11,850 for financial and ethics training tracking and administration,
+    - Total contract amount not to exceed $182,550 within Oct 23, 2023 to Sep 20, 2028 terms,
+    - Proposal: Adopt resolution authorizing City Manager to execute amendment
+  ]
+
+=== FAILED: 2026-04-14 item 9 ===
+Title: Contracts for On-Call Hardscape Installation and Repair Services at Parks, Recreation, and Waterfront Facilities
+Raw response:
+{
+  "title": "On-Call Hardscape Services Contracts",
+  "bullets": [
+    "Authorizes City Manager to execute on-call contracts for hardscape installation and repair services at Parks, Recreation, and Waterfront Facilities",
+    "Amends existing contracts to include three-year renewal terms",
+    "Affects: Parks, Recreation, and Waterfront Facilities"
+  ]
+
+=== FAILED: 2026-04-14 item 12 ===
+Title: Referral to the City Manager and the Parks Commission the Request to Develop and Implement a Plan and Identify Budget to Rename City of Berkeley Locations, Events, and the City Holiday Currently Named for Cesar Chavez, and Engage with the Chavez/Huerta Commemoration Period Partners and Latinos Unidos de Berkeley to Bring Back to City Council Recommendations for How the City of Berkeley May Move Forward with a Name Changes That Will Continue to Honor the Legacy of Labor Organizing and Solidarity for Farm Workers and Recognize Farm Workers as the Backbone of America
+Raw response:
+{
+  "title": "Rename Cesar Chavez Nameday City Honors",
+  "bullets": [
+    "Refer to City Manager & Parks Commission to develop plan and budget for renaming Berkeley locations, events & holiday honoring Cesar Chavez's legacy",
+    "Engage with Chavez/Huerta Commemoration Period partners & Latinos Unidos de Berkeley on recommendations for name changes that honor labor organizing & solidarity for farm workers",
+    "Identify potential financial implications (see attached report) - Proposed — not yet passed"
+  ]
+
+=== FAILED: 2026-04-14 item 13 ===
+Title: Referral to Establish a Citywide Local Density Bonus Program  to Facilitate Lower-Cost Ownership Homes(Condominiums)(Reviewed by the Land Use, Housing & Economic Development Committee)
+Raw response:
+{
+  "title": "Local Density Bonus Program Proposal",
+  "bullets": [
+    "Bans creation of on-site below-market-rate condo units for in-lieu affordable housing fee payment",
+    "Pays current in-lieu affordable housing fee to the City's Housing Trust Fund instead",
+    "Applies citywide or downtown, with options for applicability: projects vested prior to Jan. 1, 2025 only; or projects on San Pablo Avenue",
+    "Incentivizes new condominium development through density bonuses and concessions",
+    "Upholds City workforce standards under concession rules"
+  ]
+
+=== FAILED: 2026-04-14 item 17 ===
+Title: Referral to the City Manager: Amendments to the Berkeley Green Code for Newly Constructed Buildings and Existing Construction(Reviewed by the Facilities, Infrastructure, Transportation, Environment & Sustainability Policy Committee)
+Raw response:
+{
+  "title": "City Manager Referral",
+  "bullets": [
+    "Bans glue trap sales citywide",
+    "Hires contractor for $50K (expedited permitting pathway for California apprenticeship program)",
+    "Proposed — not yet passed: Development of Single Source Energy Margin code"
+  ]
+
+=== FAILED: 2026-03-24 item 1 ===
+Title: Amendments to BMC Title 23 (Zoning) to Update the Regulation of Nonconforming Lot Coverage, Floor Area Ratio and Density for Residential Uses in Selected Zoning Districts
+Raw response:
+{
+  "title": "Update Nonconforming Lot Coverage Rules in R-1, R-2, R-2A, MU-R Districts",
+  "bullets": [
+    "Updates nonconforming lot coverage limits for R-1, R-2, R-2A, and MU-R zones to match current citywide standards.",
+    "Revises floor area ratio (FAR) and density requirements for residential uses in these districts to reflect recent changes.",
+    "Applicable districts: R-1, R-2, R-2A, and MU-R",
+    "Effective date: 2026-03-24"
+  ]
+
+=== FAILED: 2026-03-24 item 10 ===
+Title: Contract: Lehr Upfitters OPCO dba Lehr Auto for Police Vehicle Supplies, Equipment, and Installation Services
+Raw response:
+{
+  "title": "New Police Vehicle Supplies Contract",
+  "bullets": [
+    - Contract with Lehr Upfitters OPCO dba Lehr Auto for $1,500,000,
+      April 1, 2026 – June 30, 2029
+    - Approval for City Manager to execute contract
+  ]
+
+=== FAILED: 2026-03-24 item 21 ===
+Title: Letter of Gratitude to the Metropolitan Transportation Commission for their Support of Full Implementation of a Strong Transit-Oriented Communities Policy
+Raw response:
+{
+  "title": "Full TOC Policy Adoption",
+  "bullets": [
+    "Recognizes MTC's support for Full Implementation of a Strong Transit-Oriented Communities Policy",
+    "Adopts and implements policy effective March 24, 2026",
+    "Applies to all businesses and schools with MTC-approved development projects"
+  ]
+
+=== FAILED: 2026-03-10 item 1 ===
+Title: Amendments to Title 21 (Subdivisions Ordinance) and Title 23 (Zoning Ordinance) to implement Senate Bill (SB) 684
+Raw response:
+{
+  "title": "SB 684 Updates to City Codes",
+  "bullets": [
+    "Amends Subdivisions Ordinance (Title 21) and Zoning Ordinance (Title 23)",
+    "Affects small-lot subdivisions with compliant SB 684 path, effective [insert date]",
+    "Establishes local Parcel-Map path for lower-density projects meeting residential density requirements",
+    "Reported financial implications to be reviewed in separate document",
+    "Scheduled for second reading on March 10, 2026"
+
+=== FAILED: 2026-03-10 item 3 ===
+Title: Ashby BART East Lot Transit Oriented Development Request for Proposal Framework
+Raw response:
+{
+  "title": "Authorize RFP & NOFA for East Lot Transit-Oriented Development",
+  "bullets": [
+    "Releases RFP & NOFA to solicit proposals from development teams for East Lot transit-oriented development project",
+    "Property location: Adeline Street and Woolsey Street, South Berkeley",
+    "Project scope includes plans, capacity, experience, and interest in developing the property"
+  ]
+
+=== FAILED: 2026-03-10 item 4 ===
+Title: Contract No. 32300149 Amendment: mySidewalk, Inc. for HHCS Web-Based Population Health Data Platform
+Raw response:
+{
+  "title": "Amend Contract with mySidewalk, Inc. for HHCS Web-Based Population Health Data Platform",
+  "bullets": [
+    "Authorizes City Manager to sign amendment worth $50,618, bringing total contract value to $207,928.",
+    "Extends contract term end date to April 24, 2027",
+    "Funded by: Various Funds - $50,618"
+  ]
+
+=== FAILED: 2026-03-10 item 14 ===
+Title: Amendments to BMC Title 23 (Zoning) to Update the Regulation of Nonconforming Lot Coverage, Floor Area Ratio and Density for Residential Uses in Selected Zoning Districts
+Raw response:
+{
+  "title": "Zoning Regulation Updates",
+  "bullets": [
+    "Bans glue trap sales citywide"
+    # Removed, this is not related to the text
+    ,
+    "Applies to all businesses and schools in R-1, R-2, R-2A, and MU-R zoning districts"
+    ,
+    "Proposed — not yet passed for adoption of ordinance amending BMC Title 23 Section 23.324.050"
+  ]
+}
+
+=== FAILED: 2026-04-21 item 10 ===
+Title: Contract No. 32500090 Amendment: Bay Construction Co. for the Second Street STAIR Center Site Improvements and Shelter Units Project Specification No.23-11603-C
+Raw response:
+{
+  "title": "Bay Construction Co. Contract Amendment",
+  "bullets": [
+    - Awards Contract No. 32500090 to Bay Construction Co. for $1,087,750,
+    - Increases contract amount from $1,069,200 by $18,550,
+    - Project Specification No.23-11603-C: Second Street STAIR Center Site Improvements and Shelter Units
+  ]}
+
+=== FAILED: 2026-04-21 item 11 ===
+Title: Social Justice Implications of contracts with the Immigration Data Broker, Flock Safety
+Raw response:
+{
+  "title": "Cancel Berkeley's Contracts with Immigration Data Broker",
+  "bullets": [
+    "- Cancels contracts with Flock Safety for public surveillance images and video footage",
+    "- Closes "cloud-based" storage to Trump administration access due to data sharing with immigration authorities"
+  ]
+}
+
+=== FAILED: 2026-04-14 item 1 ===
+Title: Contract No. 32400067 Amendment: Westcoast Online Information Systems, Inc. DBA NetFile for Online Campaign Reporting, Public Financing Administration, Form 700 Filing and Tracking, State Law SB 827 Fiscal & Financial Training and Tracking, and State Law AB 1234 Ethics Training and Tracking
+Raw response:
+{
+  "title": "Increase Funding for Online Campaign Reporting and Ethics Training",
+  "bullets": [
+    - Increases contract amount by $11,850,
+    - Total not-to-exceed $182,550,
+    - Term remains October 23, 2023 to September 20, 2028
+  ]
+}
+
+=== FAILED: 2026-04-14 item 4 ===
+Title: Contract No 32200032 Amendment: Administration of Downtown Berkeley Property Based Business Improvement District (DPBID), with the Downtown Berkeley Association
+Raw response:
+{
+  "title": "Amend Contract No. 32200032 to Support Downtown Berkeley DPBID",
+  "bullets": [
+    - Increases contract amount from NTE $7,285,257 to NTE $8,693,353 by $1,408,096,
+    - Allows DBA to receive pass-through amounts above existing Not-to-Exceed (NTE) amount,
+    - Modifies existing contract with Downtown Berkeley Association (DBA)
+  ]}
+
+=== FAILED: 2026-04-14 item 8 ===
+Title: Contract No. 32200185 Amendment: Sonya Dublin Consulting to Provide Evaluation Services
+Raw response:
+{
+  "title": "Amendment to Contract No. 32200185",
+  "bullets": [
+    - Increases contract amount by $62,400,
+    - Total not-to-exceed amount now $171,600,
+    - Meeting date: 2026-04-14
+  ]
+}
+
+=== FAILED: 2026-03-24 item 8 ===
+Title: Mills Act Contract – 21 Mosswood Road
+Raw response:
+{
+  "title": "Mills Act Contract",
+  "bullets": [
+    "Authorizes $X" to enter into Mills Act contract with Isaac Warshauer and Laura Veit for 21 Mosswood Road property maintenance and restoration",
+    "Property: 21 Mosswood Road, City Landmark"
+  ]
+}
+
+=== FAILED: 2026-03-24 item 11 ===
+Title: Contract: Peterson Trucks, Inc. for Heavy Duty Vehicle Parts and Service
+Raw response:
+{
+  "title": "Contract Awarded",
+  "bullets": [
+    - Awards contract to Peterson Trucks, Inc. for heavy duty vehicle parts and service in an amount not to exceed $300,000,
+    - Term of contract runs from April 1, 2026, to April 14, 2027, with option to extend three more years,
+    - Total potential duration of contract is seven years
+  ]}
+
+=== FAILED: 2026-03-10 item 3 ===
+Title: Ashby BART East Lot Transit Oriented Development Request for Proposal Framework
+Raw response:
+{
+  "title": "Authorizing Request for Proposals for Ashby BART East Lot Transit Oriented Development",
+  "bullets": [
+    - Authorizes City Manager to release RFP and NOFA for East Lot development,
+    - Solicits proposals from developers, service providers, and architects regarding the property at Adeline Street and Woolsey Street in South Berkeley,
+    - Project location: Adeline Street and Woolsey Street in South Berkeley
+  ]}
+
+=== FAILED: 2026-03-10 item 12 ===
+Title: Berkeley Free Clinic Critical Renovations: Relinquishment of Council Office Budget Funds to General Fund and Grant of Such Funds
+Raw response:
+{
+  "title": "Berkeley Free Clinic Critical Renovations",
+  "bullets": [
+    - Relinquishes $500 from Vice Mayor Lunaparra's discretionary fund to Berkeley Free Clinic,
+    - Relinquishes $500 from Councilmember Taplin's discretionary fund to Berkeley Free Clinic,
+    - Contributes additional funds to Berkeley Free Clinic for critical renovations at 830 University Avenue
+  ]}
+
+=== FAILED: 2026-04-21 item 14 ===
+Title: Support SB 1301 (Allen), Reforming the Insurance Nonrenewal Process
+Raw response:
+{
+  "title": "Support SB 1301 (Allen) Reforming the Insurance Nonrenewal Process",
+  "bullets": [
+    - Bans glue trap sales citywide,
+    - Hires contractor for $50K
+  ]
+}
+
+=== FAILED: 2026-04-21 item 17 ===
+Title: Setting Measurable Goals and Metrics for Key City Priorities(Reviewed by the Health, Life, Enrichment, Equity & Community Committee)
+Raw response:
+{
+  "title": "Setting Measurable Goals for City Priorities",
+  "bullets": [
+    "- Develop 10-20 measurable goals and metrics by the end of 2026, reflecting key priorities such as housing production, public safety, transportation, and economic development."
+    "- Establish quarterly updates with progress towards these goals via a dashboard on the city website or other mechanism."
+    "- Report on goals and metrics quarterly through a City Council agenda item or other frequency."
+    "- Analyze similar work by peer cities and comparable jurisdictions to identify effective goal-setting processes and methodologies."
+    "- Explore opportunities to quantify social costs and benefits for policy recommendations."
+  ]}
+
+=== FAILED: 2026-04-14 item 1 ===
+Title: Contract No. 32400067 Amendment: Westcoast Online Information Systems, Inc. DBA NetFile for Online Campaign Reporting, Public Financing Administration, Form 700 Filing and Tracking, State Law SB 827 Fiscal & Financial Training and Tracking, and State Law AB 1234 Ethics Training and Tracking
+Raw response:
+{
+  "title": "City Council Contract Amendment",
+  "bullets": [
+    - Increases contract amount by $11,850 for financial and ethics training tracking and administration,
+      totaling $182,550
+    - Term extended from Oct 23, 2023 to Sept 20, 2028
+    - Total cost for original term: $171,700
+    - Amount added to the not-to-exceed amount of contract No. 32400067
+  ]}
+
+=== FAILED: 2026-04-14 item 15 ===
+Title: Celebración Cultural Sylvia Mendez (Spring Cultural Celebration) by the Sylvia Mendez School PTA: Relinquishment of Council Office Budget Funds to General Fund and Grant of Such Funds
+Raw response:
+{
+  "title": "Sylvia Mendez School PTA Spring Celebration",
+  "bullets": [
+    - Relinquishes $1,000 from Ben Bartlett's discretionary office budget to Sylvia Mendez Elementary School PTA,
+    - Funds will be transferred to the City’s General Fund,
+    - Contribution from other Councilmembers welcome
+  ]}
+
+=== FAILED: 2026-03-24 item 9 ===
+Title: Contract No. 32400052 Amendment: Berry Brothers Towing and Transport Inc.
+Raw response:
+{
+  "title": "Extend Towing Services Contract with Berry Brothers",
+  "bullets": [
+    "Bans glue trap sales citywide"
+    is not correct. Start with the action or subject instead.
+
+"Ban glue traps"
+, 
+"Berry Brothers Towing and Transport Inc.",
+"$50,000 to $100,000",
+"November 1, 2023 – October 31, 2027",
+"Conducts towing services"
+]}
+
+=== FAILED: 2026-03-10 item 3 ===
+Title: Ashby BART East Lot Transit Oriented Development Request for Proposal Framework
+Raw response:
+{
+  "title": "Request for Proposals for Ashby BART East Lot Transit Oriented Development",
+  "bullets": [
+    - Releases RFP and NOFA to solicit proposals from development teams,
+    - Solicits plans, capacity, experience, and interest in developing the East Lot property at Adeline Street and Woolsey Street,
+    - Authorized by a Resolution adopted on March 10, 2026
+  ]}
+
+=== FAILED: 2026-04-21 item 14 ===
+Title: Support SB 1301 (Allen), Reforming the Insurance Nonrenewal Process
+Raw response:
+{
+  "title": "Support SB 1301 (Allen) Today",
+  "bullets": [
+    - Bans glue trap sales citywide,
+    - Hires contractor for $50K,
+    - Applies to all businesses and schools
+  ]
+}
+

@@ -1,0 +1,66 @@
+Live Personalization — 2026-04-27 16:02
+Model: llama3.2:3b   Items in pool: 50
+
+======================================================================
+USER:      5a155472-6a3b-4b3b-bfc5-97fe8fc25bcb
+======================================================================
+
+SURVEY ANSWERS (raw):
+  zip_code: {'text': '02459'}
+  top_issues: {'values': ['environment', 'civil_rights', 'technology_privacy']}
+  neighborhood_change: {'value': 'open to some change'}
+  housing_situation: {'value': 'rent'}
+  has_school_children: {'value': 'no'}
+  govt_transparency: {'value': 'somewhat important'}
+  city_budget_interest: {'value': 'care a lot'}
+  surveillance_concern: {'value': 'not concerned'}
+  immigration_importance: {'value': 'somewhat important'}
+
+PROFILE (natural language):
+  I am a renter in zip code 02459. My top priorities are environmental sustainability, civil rights and immigration, and technology and data privacy. I am open to some new development in my neighborhood. I somewhat care about government transparency and spending. I am not particularly concerned about surveillance or data privacy. Immigration-related local policies are somewhat important to me. I do not have school-age children.
+
+TOP PICKS:
+  #1  [score 0.688 | relevance 0.555 | importance 6/10 | cat_match 1 | civil_rights, technology_privacy]
+       Social Justice Implications of contracts with the Immigration Data Broker, Flock Safety  (2026-04-21)
+  Why: This agenda item is relevant to this user because it involves immigration data sharing with authorities, specifically Flock Safety's role in helping cities collect and share surveillance footage that could potentially be used against immigrants, aligning with their priorities on civil rights and immigration.
+  Summary:
+  Here's a summary:  The city council is deciding not to renew a
+  contract with Flock Safety, a company that helps cities collect
+  surveillance images and footage from cameras. This means
+  Berkeley will stop sharing its surveillance data with
+  immigration authorities.  Berkeley residents who use the city's
+  public spaces (like parks or streets) are affected because their
+  images might be shared with immigration authorities if the
+  contract isn't canceled.  The money involved is not explicitly
+  stated, but it likely refers to an annual payment for the
+  service.   This action is a proposal (suggesting cancellation of
+  the contract).
+
+  #2  [score 0.674 | relevance 0.534 | importance 4/10 | cat_match 1 | housing_development, environment]
+       Amendments to BMC Title 3.24 (Landmarks Preservation Commission) to Revise Procedures for Designating Landmarks, Historic Districts and Structures of Merit and Incorporate Technical Edits  (2026-04-14)
+  Why: As a renter in zip code 02459, this agenda item is relevant because the proposed changes to the Landmarks Preservation Commission could impact property owners, including landlords or building managers, which may affect your own living situation and potentially influence local development and architecture in your neighborhood.
+  Summary:
+  Here's a summary:  The city is considering changing how it
+  decides which buildings are special and should be protected.
+  This will affect property owners who may have their properties
+  designated as landmarks or historic districts.  Money matters:
+  None mentioned, but changes might involve staff time and funding
+  for updates to the landmark designation process.  Dates: The
+  change would go into effect on April 14, 2026.  Address: Not
+  specified, but any property in Berkeley could be affected if its
+  designations are updated.  This is a proposal (suggestion) for a
+  new law that needs two readings before it becomes official.
+
+  #3  [score 0.66 | relevance 0.514 | importance 8/10 | cat_match 1 | civil_rights, administrative]
+       Support SB 1257 (Arreguin), Federal Immigration Enforcement: Report  (2026-04-21)
+  Why: This agenda item is relevant to you because it addresses your priority of immigration-related local policies, as California and the US cities that partner with federal authorities for immigration enforcement would be directly impacted by a decision to stop cooperation.
+  Summary:
+  Here's what's happening:  * The city is considering supporting a
+  state bill (SB 1257) that asks California to stop working with
+  the federal government on immigration enforcement. * People who
+  are already in the US without documents, or those who are
+  undocumented immigrants and their families, will be most
+  affected by this decision. * Money: None mentioned * Date: April
+  21, 2026 (when the council votes) * Address: City Hall * Next
+  step: The city council will vote on whether to support the bill.
+

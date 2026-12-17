@@ -1,0 +1,16 @@
+[
+    {"question_key": "financial_situation", "answer": {"value": "Comfortable"}},
+    {"question_key": "income_range", "answer": {"value": "$75k–$99k"}},
+    {"question_key": "life_stage", "answer": {"value": "Student"}},
+    {"question_key": "age_range", "answer": {"value": "18-23"}},
+    {"question_key": "has_dependents", "answer": {"value": "No"}},
+    {"question_key": "housing_situation", "answer": {"value": "rent"}},
+    {"question_key": "daily_time", "answer": {"value": "Less than 2 minutes"}},
+    {"question_key": "gender", "answer": {"value": "Man"}},
+    {"question_key": "race_ethnicity", "answer": {"values": ["white"]}},
+    {"question_key": "religion", "answer": {"value": "Jewish"}},
+    {"question_key": "politics_follow", "answer": {"value": "Rarely"}},
+    {"question_key": "education", "answer": {"value": "college"}},
+    {"question_key": "time_in_area", "answer": {"value": "1–3 years"}},
+    {"question_key": "recent_impacts", "answer": {"values": ["Student debt"]}}
+  ]
